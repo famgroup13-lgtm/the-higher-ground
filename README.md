@@ -105,26 +105,4 @@ render();
 </body>
 </html>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Higher Ground</title>
-<style>
-body{font-family:Arial,sans-serif;background:#fff8e7;text-align:center;padding:40px;color:#3b2a00}
-h1{color:#b8860b;font-size:48px;margin:0}
-.card{background:white;max-width:600px;margin:24px auto;padding:24px;border-radius:16px;box-shadow:0 2px 8px #0002}
-</style>
-</head>
-<body>
-<h1>👑 THG</h1>
-<h2>The Higher Ground</h2>
-<p>Faith-based Bible teaching through photos and video</p>
-<div class="card">
-<h3>Psalm 23:1</h3>
-<p>The Lord is my shepherd; I shall not want.</p>
-<p>Ministry first. Free for everyone.</p>
-</div>
-</body>
-</html>
+
